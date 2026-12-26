@@ -1,4 +1,4 @@
-// node build.mjs: writes docs/**/index.html, docs/sitemap.xml, docs/img/label.svg and README.{de,fr,es,id}.md from texts.mjs and formats.csv.
+// node build.mjs: writes docs/**/index.html, docs/sitemap.xml, docs/img/label.svg and README.*.md from texts.mjs and formats.csv.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import T from "./texts.mjs";
 const SITE = "https://disable-0001.github.io/sneaker-box-label-reader/", REPO = "https://github.com/disable-0001/sneaker-box-label-reader";
@@ -24,7 +24,7 @@ ${[...bars].map((b, i) => b === "1" ? `<rect x="${60 + i * 3}" y="145" width="3"
 ${n(25, 200)}1</text>${n(25, 84)}2</text>${n(352, 94)}3</text>${n(405, 234)}4</text></svg>\n`);
 
 for (const [l, t] of Object.entries(T)) {
-  const up = t.dir ? "../" : "", num = new Intl.NumberFormat(l, { useGrouping: "always" }), pct = (v) => num.format(v) + (l === "en" || l === "id" ? "%" : "\u00a0%");
+  const up = t.dir ? "../" : "", num = new Intl.NumberFormat(l, { useGrouping: "always" }), pct = (v) => num.format(v) + (!["de", "fr", "es"].includes(l) ? "%" : "\u00a0%");
   const ld = [{ "@context": "https://schema.org", "@type": "WebApplication", name: t.title, url: SITE + t.dir, description: t.description, inLanguage: l, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" }, creator: { "@type": "Organization", name: "Barcodes.gg", url: "https://barcodes.gg/" } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: t.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }];
   mkdirSync("docs/" + t.dir, { recursive: true });

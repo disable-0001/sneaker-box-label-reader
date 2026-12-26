@@ -75,7 +75,7 @@ python sneaker_label.py "NEW BALANCE 530 MR530SG US 5.5 UK 5 EU 38 194182854817 
 
 ## Andere Sprachen
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Bahasa Indonesia](README.id.md)
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md)
 
 Von [Barcodes.gg](https://barcodes.gg/), einer Barcode-Datenbank für Sneaker und Streetwear.
 

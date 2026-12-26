@@ -4,7 +4,7 @@ A label on a sneaker box has four fields. This repository explains them, lists t
 
 **[Read a label in the browser](https://disable-0001.github.io/sneaker-box-label-reader/)**: type the text of a label, a barcode or a style code. The page is free and sends no data.
 
-[Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Bahasa Indonesia](README.id.md)
+[Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md)
 
 ![Drawing of a sneaker box label with four numbered fields: barcode, style code, size and country](docs/img/label.svg)
 

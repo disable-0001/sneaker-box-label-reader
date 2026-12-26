@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wat betekent de barcode op een schoenendoos? Label lezen</title>
+<meta name="description" content="De barcode op een schoenendoos is de GTIN van één maat in één kleur. Lees gratis de barcode, stijlcode, maat en het land van het label.">
+<link rel="canonical" href="https://disable-0001.github.io/sneaker-box-label-reader/nl/">
+<link rel="alternate" hreflang="en" href="https://disable-0001.github.io/sneaker-box-label-reader/">
+<link rel="alternate" hreflang="de" href="https://disable-0001.github.io/sneaker-box-label-reader/de/">
+<link rel="alternate" hreflang="fr" href="https://disable-0001.github.io/sneaker-box-label-reader/fr/">
+<link rel="alternate" hreflang="es" href="https://disable-0001.github.io/sneaker-box-label-reader/es/">
+<link rel="alternate" hreflang="id" href="https://disable-0001.github.io/sneaker-box-label-reader/id/">
+<link rel="alternate" hreflang="it" href="https://disable-0001.github.io/sneaker-box-label-reader/it/">
+<link rel="alternate" hreflang="pt" href="https://disable-0001.github.io/sneaker-box-label-reader/pt/">
+<link rel="alternate" hreflang="nl" href="https://disable-0001.github.io/sneaker-box-label-reader/nl/">
+<link rel="alternate" hreflang="pl" href="https://disable-0001.github.io/sneaker-box-label-reader/pl/">
+<link rel="alternate" hreflang="x-default" href="https://disable-0001.github.io/sneaker-box-label-reader/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Wat betekent de barcode op een schoenendoos? Label lezen","url":"https://disable-0001.github.io/sneaker-box-label-reader/nl/","description":"De barcode op een schoenendoos is de GTIN van één maat in één kleur. Lees gratis de barcode, stijlcode, maat en het land van het label.","inLanguage":"nl","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Organization","name":"Barcodes.gg","url":"https://barcodes.gg/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wat is een GTIN bij schoenen?","acceptedAnswer":{"@type":"Answer","text":"GTIN betekent Global Trade Item Number. Op schoenendozen staat hij meestal als UPC-A met 12 cijfers of als EAN-13 met 13 cijfers. Een UPC met een nul ervoor is hetzelfde productnummer als EAN."}},{"@type":"Question","name":"Laat de barcode zien waar de schoen is gemaakt?","acceptedAnswer":{"@type":"Answer","text":"Nee. De eerste cijfers laten zien welke GS1-organisatie het nummer heeft uitgegeven. Het productieland staat op de regel ‘Made in’."}},{"@type":"Question","name":"Staat de prijs in de barcode?","acceptedAnswer":{"@type":"Answer","text":"Nee. De kassa zoekt de prijs op in het systeem van de winkel."}},{"@type":"Question","name":"Wat is het verschil tussen de barcode en de stijlcode?","acceptedAnswer":{"@type":"Answer","text":"De stijlcode staat voor het model en de kleur en is voor alle maten hetzelfde. De barcode verschilt per maat. Een schoen in 14 maten heeft één stijlcode en 14 barcodes."}},{"@type":"Question","name":"Hoe herken ik een sneaker zonder de doos?","acceptedAnswer":{"@type":"Answer","text":"Lees het label aan de binnenkant van de tong of aan de binnenzijde van de schoen. Daar staan de stijlcode, de maat en het land opnieuw. Zoek daarna op die stijlcode."}},{"@type":"Question","name":"Wat vertelt een label niet?","acceptedAnswer":{"@type":"Answer","text":"Een label noemt een product. Over het paar zelf zegt het niets: een label is te kopiëren en in een doos kan een ander paar zitten."}}]}]</script>
+</head>
+<body>
+<nav><a href=".././" lang="en" hreflang="en">English</a> <a href="../de/" lang="de" hreflang="de">Deutsch</a> <a href="../fr/" lang="fr" hreflang="fr">Français</a> <a href="../es/" lang="es" hreflang="es">Español</a> <a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="../it/" lang="it" hreflang="it">Italiano</a> <a href="../pt/" lang="pt" hreflang="pt">Português</a> <b>Nederlands</b> <a href="../pl/" lang="pl" hreflang="pl">Polski</a></nav>
+<main>
+<h1>Wat betekent de barcode op een schoenendoos?</h1>
+<p>De barcode op een schoenendoos is een productnummer, de GTIN. Hij staat voor één model in één kleur en één maat. De dozen van maat 42 en 43 van dezelfde schoen hebben dus verschillende barcodes. De prijs, de productiedatum en het productieland staan niet in de barcode.</p>
+<form id="f" onsubmit="return false">
+<label class="wide">Typ de tekst van het label, of alleen de barcode, of alleen de stijlcode<textarea name="text" rows="3" required placeholder="NEW BALANCE 530 MR530SG US 5.5 UK 5 EU 38 194182854817 MADE IN VIETNAM"></textarea></label>
+<button>Label lezen</button>
+</form>
+<div id="out" role="status"></div>
+<p class="note">De pagina leest de tekst in je browser en verstuurt geen gegevens.</p>
+<h2>De vier gegevens op het label</h2>
+<figure><img src="../img/label.svg" width="640" height="330" alt="Tekening van het label van een schoenendoos met vier genummerde gegevens: barcode, stijlcode, maat en land"><figcaption class="note">Dit is een tekening, geen bestaand label. De barcode is een testnummer.</figcaption></figure>
+<div class="scroll"><table><tr><td></td><th>Gegeven</th><th>Wat het zegt</th><th>Voorbeeld</th></tr><tr><td>1</td><td>Barcode</td><td>Eén maat in één kleur. UPC-A met 12 cijfers of EAN-13 met 13 cijfers</td><td>194182854817</td></tr><tr><td>2</td><td>Stijlcode (style code)</td><td>Het model en de kleur. Bij elke maat hetzelfde</td><td>MR530SG</td></tr><tr><td>3</td><td>Maat</td><td>US, UK en EU, bij sommige merken ook centimeters. New Balance zet de breedte erbij</td><td>US 5.5 UK 5 EU 38</td></tr><tr><td>4</td><td>Land</td><td>Het productieland, na ‘Made in’</td><td>Made in Vietnam</td></tr></table></div>
+<p><a href="https://barcodes.gg/blog/how-to-read-a-sneaker-box-label">Uitleg met schema voor Nike, Jordan, adidas en New Balance (in het Engels)</a></p>
+<h2>Vragen</h2>
+<h3>Wat is een GTIN bij schoenen?</h3>
+<p>GTIN betekent Global Trade Item Number. Op schoenendozen staat hij meestal als UPC-A met 12 cijfers of als EAN-13 met 13 cijfers. Een UPC met een nul ervoor is hetzelfde productnummer als EAN.</p>
+<h3>Laat de barcode zien waar de schoen is gemaakt?</h3>
+<p>Nee. De eerste cijfers laten zien welke GS1-organisatie het nummer heeft uitgegeven. Het productieland staat op de regel ‘Made in’.</p>
+<h3>Staat de prijs in de barcode?</h3>
+<p>Nee. De kassa zoekt de prijs op in het systeem van de winkel.</p>
+<h3>Wat is het verschil tussen de barcode en de stijlcode?</h3>
+<p>De stijlcode staat voor het model en de kleur en is voor alle maten hetzelfde. De barcode verschilt per maat. Een schoen in 14 maten heeft één stijlcode en 14 barcodes.</p>
+<h3>Hoe herken ik een sneaker zonder de doos?</h3>
+<p>Lees het label aan de binnenkant van de tong of aan de binnenzijde van de schoen. Daar staan de stijlcode, de maat en het land opnieuw. Zoek daarna op die stijlcode.</p>
+<h3>Wat vertelt een label niet?</h3>
+<p>Een label noemt een product. Over het paar zelf zegt het niets: een label is te kopiëren en in een doos kan een ander paar zitten.</p>
+<h2>Stijlcodes van 15 merken</h2>
+<p>De stijlcode staat leesbaar op het label en elk merk heeft een eigen formaat:</p>
+<div class="scroll"><table><tr><th>Merk</th><th>Voorbeeld</th><th class="n">Geteste codes</th><th class="n">Past</th></tr><tr><td>Nike</td><td>DD1391-100</td><td class="n">4.853</td><td class="n">100%</td></tr><tr><td>Jordan</td><td>FQ8138-600</td><td class="n">1.469</td><td class="n">100%</td></tr><tr><td>adidas</td><td>IF7087</td><td class="n">2.294</td><td class="n">99,9%</td></tr><tr><td>New Balance</td><td>MR530SG</td><td class="n">1.300</td><td class="n">91,2%</td></tr><tr><td>ASICS</td><td>1203A537-110</td><td class="n">584</td><td class="n">100%</td></tr><tr><td>PUMA</td><td>398846-02</td><td class="n">358</td><td class="n">100%</td></tr><tr><td>Converse</td><td>A19080C</td><td class="n">295</td><td class="n">100%</td></tr><tr><td>Vans</td><td>VN000E8VBGK</td><td class="n">286</td><td class="n">100%</td></tr><tr><td>On</td><td>3MG10051043</td><td class="n">331</td><td class="n">100%</td></tr><tr><td>Salomon</td><td>L47450600</td><td class="n">267</td><td class="n">100%</td></tr><tr><td>HOKA</td><td>1162030-BBLC</td><td class="n">208</td><td class="n">100%</td></tr><tr><td>UGG</td><td>1116109-CHE</td><td class="n">302</td><td class="n">100%</td></tr><tr><td>Crocs</td><td>213518-90H</td><td class="n">262</td><td class="n">99,6%</td></tr><tr><td>Saucony</td><td>S70739-9</td><td class="n">175</td><td class="n">100%</td></tr><tr><td>Mizuno</td><td>D1GA210405</td><td class="n">64</td><td class="n">100%</td></tr></table></div>
+<p class="note">We hebben één patroon per merk getest op 13.048 stijlcodes uit de open catalogus van Barcodes.gg. Nike en Jordan gebruiken hetzelfde formaat. <a href="https://github.com/disable-0001/sneaker-box-label-reader/blob/main/formats.csv">formats.csv</a></p>
+</main>
+<footer><p>Gemaakt door <a href="https://barcodes.gg/">Barcodes.gg</a>, een barcodedatabase voor sneakers en streetwear. <a href="https://github.com/disable-0001/sneaker-box-label-reader/blob/main/README.nl.md">GitHub</a></p></footer>
+<script type="module">
+import { parse } from "../label.js";
+const R = {"barcode":"Barcode","style":"Stijlcode","brand":"Merken met dit formaat","US":"Maat US","UK":"Maat UK","EU":"Maat EU","CM":"Centimeters","country":"Productieland"}, TYPE = {"12":"UPC-A, 12 cijfers","13":"EAN-13, 13 cijfers","14":"GTIN-14, 14 cijfers"}, f = document.getElementById("f"), out = document.getElementById("out");
+const add = (tag, text, to = out) => { const e = document.createElement(tag); e.textContent = text; to.append(e); return e; };
+const link = (href, text) => { add("a", text, add("p", "")).href = href; };
+f.addEventListener("submit", (e) => {
+  e.preventDefault(); out.replaceChildren();
+  const r = parse(f.text.value);
+  if (r.wrong) add("p", "Het controlecijfer van deze barcode klopt niet: {n}. Lees de cijfers opnieuw.".replace("{n}", r.wrong)).className = "verdict";
+  const rows = [[R.barcode, r.barcode && r.barcode + " (" + TYPE[r.barcode.length] + ")"], [R.style, r.style_code], [R.brand, r.brands.join(", ")], ...["US", "UK", "EU", "CM"].map((k) => [R[k], r.sizes[k]]), [R.country, r.country]].filter((x) => x[1]);
+  if (!rows.length && !r.wrong) { add("p", "Geen barcode en geen bekende stijlcode gevonden. Typ de cijfers onder de streepjes of de code van de schoen.").className = "verdict"; return; }
+  if (rows.length) { const dl = add("dl", ""); for (const [k, v] of rows) { add("dt", k, dl); add("dd", v, dl); } }
+  if (r.barcode) link("https://barcodes.gg/barcode/" + r.barcode, "Zoek de schoen bij deze barcode");
+  else if (r.style_code) link("https://barcodes.gg/style-code-lookup", "Zoek op stijlcode");
+});
+</script>
+</body>
+</html>
