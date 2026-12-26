@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was bedeutet der Barcode auf dem Schuhkarton? Etikett lesen</title>
+<meta name="description" content="Der Barcode auf dem Schuhkarton ist die GTIN einer Größe in einer Farbe. Barcode, Style-Code, Größe und Herstellungsland vom Etikett kostenlos auslesen.">
+<link rel="canonical" href="https://disable-0001.github.io/sneaker-box-label-reader/de/">
+<link rel="alternate" hreflang="en" href="https://disable-0001.github.io/sneaker-box-label-reader/">
+<link rel="alternate" hreflang="de" href="https://disable-0001.github.io/sneaker-box-label-reader/de/">
+<link rel="alternate" hreflang="fr" href="https://disable-0001.github.io/sneaker-box-label-reader/fr/">
+<link rel="alternate" hreflang="es" href="https://disable-0001.github.io/sneaker-box-label-reader/es/">
+<link rel="alternate" hreflang="id" href="https://disable-0001.github.io/sneaker-box-label-reader/id/">
+<link rel="alternate" hreflang="x-default" href="https://disable-0001.github.io/sneaker-box-label-reader/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Was bedeutet der Barcode auf dem Schuhkarton? Etikett lesen","url":"https://disable-0001.github.io/sneaker-box-label-reader/de/","description":"Der Barcode auf dem Schuhkarton ist die GTIN einer Größe in einer Farbe. Barcode, Style-Code, Größe und Herstellungsland vom Etikett kostenlos auslesen.","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Organization","name":"Barcodes.gg","url":"https://barcodes.gg/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist eine GTIN bei Schuhen?","acceptedAnswer":{"@type":"Answer","text":"GTIN steht für Global Trade Item Number. Auf Schuhkartons kommt sie meist als UPC-A mit 12 Ziffern oder als EAN-13 mit 13 Ziffern vor. Ein UPC mit einer Null davor ist dieselbe Artikelnummer als EAN."}},{"@type":"Question","name":"Zeigt der Barcode, wo der Schuh hergestellt wurde?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die ersten Ziffern zeigen nur, welche GS1-Organisation die Nummer vergeben hat. Das Herstellungsland steht in der Zeile „Made in“."}},{"@type":"Question","name":"Steht der Preis im Barcode?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die Kasse holt den Preis aus dem System des Geschäfts."}},{"@type":"Question","name":"Was ist der Unterschied zwischen Barcode und Style-Code?","acceptedAnswer":{"@type":"Answer","text":"Der Style-Code steht für Modell und Farbe und ist bei allen Größen gleich. Der Barcode ändert sich mit jeder Größe. Ein Schuh in 14 Größen hat einen Style-Code und 14 Barcodes."}},{"@type":"Question","name":"Wie finde ich das Modell ohne Karton heraus?","acceptedAnswer":{"@type":"Answer","text":"Lies das Etikett in der Zunge oder innen an der Seite des Schuhs. Dort stehen Style-Code, Größe und Land noch einmal. Suche dann nach dem Style-Code."}},{"@type":"Question","name":"Was sagt ein Etikett nicht aus?","acceptedAnswer":{"@type":"Answer","text":"Ein Etikett benennt ein Produkt. Über das Paar im Karton sagt es nichts: Etiketten lassen sich kopieren, und im Karton kann ein anderes Paar liegen."}}]}]</script>
+</head>
+<body>
+<nav><a href=".././" lang="en" hreflang="en">English</a> <b>Deutsch</b> <a href="../fr/" lang="fr" hreflang="fr">Français</a> <a href="../es/" lang="es" hreflang="es">Español</a> <a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></nav>
+<main>
+<h1>Was bedeutet der Barcode auf dem Schuhkarton?</h1>
+<p>Der Barcode auf dem Schuhkarton ist eine Artikelnummer, die GTIN. Er steht für ein Modell in einer Farbe und einer Größe. Die Kartons desselben Schuhs in EU 42 und EU 43 tragen also verschiedene Barcodes. Preis, Produktionsdatum und Herstellungsland stecken nicht im Barcode.</p>
+<form id="f" onsubmit="return false">
+<label class="wide">Text vom Etikett eingeben, oder nur den Barcode, oder nur den Style-Code<textarea name="text" rows="3" required placeholder="NEW BALANCE 530 MR530SG US 5.5 UK 5 EU 38 194182854817 MADE IN VIETNAM"></textarea></label>
+<button>Etikett auslesen</button>
+</form>
+<div id="out" role="status"></div>
+<p class="note">Die Seite liest den Text in deinem Browser aus und sendet keine Daten.</p>
+<h2>Die vier Angaben auf dem Etikett</h2>
+<figure><img src="../img/label.svg" width="640" height="330" alt="Zeichnung eines Schuhkarton-Etiketts mit vier nummerierten Angaben: Barcode, Style-Code, Größe und Land"><figcaption class="note">Zeichnung, kein echtes Etikett. Der Barcode ist eine Testnummer.</figcaption></figure>
+<div class="scroll"><table><tr><td></td><th>Angabe</th><th>Was sie aussagt</th><th>Beispiel</th></tr><tr><td>1</td><td>Barcode</td><td>Eine Größe in einer Farbe. UPC-A mit 12 Ziffern oder EAN-13 mit 13 Ziffern</td><td>194182854817</td></tr><tr><td>2</td><td>Style-Code</td><td>Modell und Farbe. Bei allen Größen gleich</td><td>MR530SG</td></tr><tr><td>3</td><td>Größe</td><td>US, UK und EU, bei manchen Marken auch Zentimeter. Bei New Balance steht die Weite dabei</td><td>US 5.5 UK 5 EU 38</td></tr><tr><td>4</td><td>Land</td><td>Das Herstellungsland, nach „Made in“</td><td>Made in Vietnam</td></tr></table></div>
+<p><a href="https://barcodes.gg/de/schuhkarton-barcode-lesen">Anleitung mit Barcode-Suche auf Deutsch</a></p>
+<h2>Fragen</h2>
+<h3>Was ist eine GTIN bei Schuhen?</h3>
+<p>GTIN steht für Global Trade Item Number. Auf Schuhkartons kommt sie meist als UPC-A mit 12 Ziffern oder als EAN-13 mit 13 Ziffern vor. Ein UPC mit einer Null davor ist dieselbe Artikelnummer als EAN.</p>
+<h3>Zeigt der Barcode, wo der Schuh hergestellt wurde?</h3>
+<p>Nein. Die ersten Ziffern zeigen nur, welche GS1-Organisation die Nummer vergeben hat. Das Herstellungsland steht in der Zeile „Made in“.</p>
+<h3>Steht der Preis im Barcode?</h3>
+<p>Nein. Die Kasse holt den Preis aus dem System des Geschäfts.</p>
+<h3>Was ist der Unterschied zwischen Barcode und Style-Code?</h3>
+<p>Der Style-Code steht für Modell und Farbe und ist bei allen Größen gleich. Der Barcode ändert sich mit jeder Größe. Ein Schuh in 14 Größen hat einen Style-Code und 14 Barcodes.</p>
+<h3>Wie finde ich das Modell ohne Karton heraus?</h3>
+<p>Lies das Etikett in der Zunge oder innen an der Seite des Schuhs. Dort stehen Style-Code, Größe und Land noch einmal. Suche dann nach dem Style-Code.</p>
+<h3>Was sagt ein Etikett nicht aus?</h3>
+<p>Ein Etikett benennt ein Produkt. Über das Paar im Karton sagt es nichts: Etiketten lassen sich kopieren, und im Karton kann ein anderes Paar liegen.</p>
+<h2>Style-Codes von 15 Marken</h2>
+<p>Der Style-Code steht im Klartext auf dem Etikett, und jede Marke hat ihr eigenes Format:</p>
+<div class="scroll"><table><tr><th>Marke</th><th>Beispiel</th><th class="n">Geprüfte Codes</th><th class="n">Passend</th></tr><tr><td>Nike</td><td>DD1391-100</td><td class="n">4.853</td><td class="n">100 %</td></tr><tr><td>Jordan</td><td>FQ8138-600</td><td class="n">1.469</td><td class="n">100 %</td></tr><tr><td>adidas</td><td>IF7087</td><td class="n">2.294</td><td class="n">99,9 %</td></tr><tr><td>New Balance</td><td>MR530SG</td><td class="n">1.300</td><td class="n">91,2 %</td></tr><tr><td>ASICS</td><td>1203A537-110</td><td class="n">584</td><td class="n">100 %</td></tr><tr><td>PUMA</td><td>398846-02</td><td class="n">358</td><td class="n">100 %</td></tr><tr><td>Converse</td><td>A19080C</td><td class="n">295</td><td class="n">100 %</td></tr><tr><td>Vans</td><td>VN000E8VBGK</td><td class="n">286</td><td class="n">100 %</td></tr><tr><td>On</td><td>3MG10051043</td><td class="n">331</td><td class="n">100 %</td></tr><tr><td>Salomon</td><td>L47450600</td><td class="n">267</td><td class="n">100 %</td></tr><tr><td>HOKA</td><td>1162030-BBLC</td><td class="n">208</td><td class="n">100 %</td></tr><tr><td>UGG</td><td>1116109-CHE</td><td class="n">302</td><td class="n">100 %</td></tr><tr><td>Crocs</td><td>213518-90H</td><td class="n">262</td><td class="n">99,6 %</td></tr><tr><td>Saucony</td><td>S70739-9</td><td class="n">175</td><td class="n">100 %</td></tr><tr><td>Mizuno</td><td>D1GA210405</td><td class="n">64</td><td class="n">100 %</td></tr></table></div>
+<p class="note">Wir haben ein Muster pro Marke an 13.048 Style-Codes aus dem offenen Katalog von Barcodes.gg geprüft. Nike und Jordan nutzen dasselbe Format. <a href="https://github.com/disable-0001/sneaker-box-label-reader/blob/main/formats.csv">formats.csv</a></p>
+</main>
+<footer><p>Von <a href="https://barcodes.gg/">Barcodes.gg</a>, einer Barcode-Datenbank für Sneaker und Streetwear. <a href="https://github.com/disable-0001/sneaker-box-label-reader/blob/main/README.de.md">GitHub</a></p></footer>
+<script type="module">
+import { parse } from "../label.js";
+const R = {"barcode":"Barcode","style":"Style-Code","brand":"Marken mit diesem Format","US":"Größe US","UK":"Größe UK","EU":"Größe EU","CM":"Zentimeter","country":"Herstellungsland"}, TYPE = {"12":"UPC-A, 12 Ziffern","13":"EAN-13, 13 Ziffern","14":"GTIN-14, 14 Ziffern"}, f = document.getElementById("f"), out = document.getElementById("out");
+const add = (tag, text, to = out) => { const e = document.createElement(tag); e.textContent = text; to.append(e); return e; };
+const link = (href, text) => { add("a", text, add("p", "")).href = href; };
+f.addEventListener("submit", (e) => {
+  e.preventDefault(); out.replaceChildren();
+  const r = parse(f.text.value);
+  if (r.wrong) add("p", "Die Prüfziffer dieses Barcodes stimmt nicht: {n}. Bitte die Ziffern noch einmal ablesen.".replace("{n}", r.wrong)).className = "verdict";
+  const rows = [[R.barcode, r.barcode && r.barcode + " (" + TYPE[r.barcode.length] + ")"], [R.style, r.style_code], [R.brand, r.brands.join(", ")], ...["US", "UK", "EU", "CM"].map((k) => [R[k], r.sizes[k]]), [R.country, r.country]].filter((x) => x[1]);
+  if (!rows.length && !r.wrong) { add("p", "Kein Barcode und kein bekannter Style-Code gefunden. Gib die Ziffern unter den Strichen oder den Code des Schuhs ein.").className = "verdict"; return; }
+  if (rows.length) { const dl = add("dl", ""); for (const [k, v] of rows) { add("dt", k, dl); add("dd", v, dl); } }
+  if (r.barcode) link("https://barcodes.gg/barcode/" + r.barcode, "Schuh zu diesem Barcode finden");
+  else if (r.style_code) link("https://barcodes.gg/style-code-lookup", "Style-Code suchen");
+});
+</script>
+</body>
+</html>

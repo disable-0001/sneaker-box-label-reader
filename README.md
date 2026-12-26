@@ -2,6 +2,12 @@
 
 A label on a sneaker box has four fields. This repository explains them, lists the style code format of 15 brands, and has a small Python script that reads the text of a label.
 
+**[Read a label in the browser](https://disable-0001.github.io/sneaker-box-label-reader/)**: type the text of a label, a barcode or a style code. The page is free and sends no data.
+
+[Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Bahasa Indonesia](README.id.md)
+
+![Drawing of a sneaker box label with four numbered fields: barcode, style code, size and country](docs/img/label.svg)
+
 | Field | What it says | Example |
 |---|---|---|
 | Barcode | One size of one colorway. UPC-A with 12 digits or EAN-13 with 13 digits | `194182854817` |
@@ -94,13 +100,6 @@ The tag inside the tongue, or on the inner side of the shoe, repeats the style c
 
 A label names a product. It does not judge the pair: a label can be copied, and a box can hold a different pair.
 
-## In other languages
-
-- **Deutsch:** Was bedeutet der Barcode auf dem Schuhkarton? Er steht für genau eine Größe einer Farbvariante eines Modells. [Barcode auf dem Schuhkarton lesen](https://barcodes.gg/de/schuhkarton-barcode-lesen)
-- **Français :** Que signifie le code-barres d'une boîte de chaussures ? Il désigne une seule pointure d'un seul coloris d'un modèle. [Lire le code-barres d'une boîte de chaussures](https://barcodes.gg/fr/lire-code-barres-boite-chaussures)
-- **Español:** ¿Qué significa el código de barras de una caja de zapatillas? Identifica una sola talla de un solo color de un modelo. [Leer el código de barras de la caja](https://barcodes.gg/es/leer-codigo-de-barras-caja-zapatillas)
-- **Bahasa Indonesia:** Apa arti barcode di kotak sepatu? Barcode itu menunjukkan satu ukuran dari satu warna sebuah model. [Arti barcode di kotak sepatu](https://barcodes.gg/id/arti-barcode-kotak-sepatu)
-
 ## In an AI assistant
 
 ```bash
@@ -113,6 +112,7 @@ The skill [`read-sneaker-label`](skills/read-sneaker-label/SKILL.md) lets an ass
 
 ```bash
 python sneaker_label.py --test
+node test.mjs
 ```
 
 Code: MIT license. `formats.csv`: CC BY 4.0, please name Barcodes.gg.
