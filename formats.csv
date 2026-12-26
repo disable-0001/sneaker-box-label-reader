@@ -1,0 +1,16 @@
+brand,example,regex,codes_tested,matched_pct,most_common_shape,shape_pct,shared_with
+Nike,DD1391-100,[A-Z]{2}\d{4}-\d{3}|\d{6}-\d{3},4853,100.0,AA0000-000,98.4,Jordan (100%); Crocs (2%)
+Jordan,FQ8138-600,[A-Z]{2}\d{4}-\d{3}|\d{6}-\d{3},1469,100.0,AA0000-000,83.5,Nike (100%); Crocs (16%)
+adidas,IF7087,[A-Z]{2}\d{4}|[A-Z]\d{5},2294,99.9,AA0000,98.7,
+New Balance,MR530SG,"(?:BBW?|GSB?|PSB|IV|PC|NM|UN|G[CKR]|M[LRS]|W[LRS]|[UMWG])\d{3,5}(?=\d*[A-Z])[A-Z0-9]{1,4}",1300,91.2,A0000AAA,18.3,Converse (0%)
+ASICS,1203A537-110,\d{4}[A-Z]\d{3}[-.]\d{3},584,100.0,0000A000-000,99.8,
+PUMA,398846-02,\d{6}-\d{2},358,100.0,000000-00,100.0,
+Converse,A19080C,A\d{5}[CF]|\d{6}[CF]|M\d{4}C?|\d[A-Z]\d{3}C?,295,100.0,A00000A,73.2,New Balance (3%)
+Vans,VN000E8VBGK,"VN0[A-Z0-9]{8,9}",286,100.0,AA000A0AAAA,16.4,
+On,3MG10051043,3[KMUW][A-Z]\d{8}|\d{2}-\d{5},331,100.0,0AA00000000,97.0,
+Salomon,L47450600,L\d{8}|LD\d{7},267,100.0,A00000000,99.6,
+HOKA,1162030-BBLC,"\d{7}-[A-Z]{3,5}",208,100.0,0000000-AAAA,64.4,UGG (100%)
+UGG,1116109-CHE,"\d{7}[A-Z]?-[A-Z]{3,5}|\d{4}-[A-Z]{3,4}",302,100.0,0000000-AAA,52.6,HOKA (79%)
+Crocs,213518-90H,"\d{5,6}-(?=[A-Z0-9]{3}\b)[A-Z0-9]{3}",262,99.6,000000-00A,40.1,Nike (21%); Jordan (21%)
+Saucony,S70739-9,"S\d{5}-\d{1,3}|S\d{6}-\d{4}|\d{4}-\d{3}",175,100.0,A00000-0,40.0,
+Mizuno,D1GA210405,[DJ]1G[A-Z]\d{3}[A-Z0-9]\d{2}|[DJ]1G[A-Z]\d{4}-\d{2},64,100.0,A0AA000000,93.8,
